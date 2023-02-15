@@ -9,7 +9,8 @@ Region file format used when saving on disk.
 ## lobotomize.animal
 ### enabled
 `Default: false`  
-If true, stuck animals will be lobotomized.
+If true, stuck animals will be lobotomized.  
+You might want to set this to false, unless you have tons (3k+) of stuck animals.
 ### check-interval
 `Default: 100`  
 How many tick between each check.  
