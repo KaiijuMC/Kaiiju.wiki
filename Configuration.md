@@ -1,44 +1,44 @@
 # kaiiju.yml
 ## region-format
 ### format
-`Default: ANVIL`
+`Default: ANVIL`  
 Region file format used when saving on disk.  
 **Available formats:**
 * `ANVIL`: Minecraft default region format.
 * `LINEAR`: Xymb linear format. [Documentation](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools)
 ## lobotomize.animal
 ### enabled
-`Default: false`
+`Default: false`  
 If true, stuck animals will be lobotomized.
 ### check-interval
-`Default: 100`
+`Default: 100`  
 How many tick between each check.  
 * Low value: checks takes more mspt. mobs are lobotomized and unlobotomized faster.
 * High value: checks takes less mspt, but vanilla behaviour may be broken.
 ### check-can-jump
-`Default: true`
+`Default: true`  
 If true, animals that can escape while jumping won't not be lobotomized.
 ### look-at-player
-`Default: false`
+`Default: false`  
 If true, stuck animals will still look at the player.
 ### float
-`Default: true`
+`Default: true`  
 If true, stuck animals will still float when in water.
 ## lobotomize.villager
 ### enabled
-`Default: false`
+`Default: false`  
 If true, stuck villager will be lobotomized.
 ### check-interval
-`Default: 100`
+`Default: 100`  
 How many tick between each check.  
 * Low value: checks takes more mspt. villagers are lobotomized and unlobotomized faster.
 * High value: checks takes less mspt, but vanilla behaviour may be broken.
 ### check-can-jump
-`Default: true`
+`Default: true`  
 If true, villagers that can escape while jumping won't not be lobotomized.
 ### check-on-bed
-`Default: true`
+`Default: true`  
 If true, villagers standing on bed won't be lobotomized.
 ### check-action-block
-`Default: true`
+`Default: true`  
 If true, villagers with access to a bed or a job site block won't be lobotomized.
