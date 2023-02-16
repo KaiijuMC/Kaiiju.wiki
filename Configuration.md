@@ -31,7 +31,8 @@ How many tick between each check.
 * High value: checks takes less mspt, but vanilla behaviour may be broken.
 ### check-can-jump
 `Default: true`  
-If true, animals that can escape while jumping won't not be lobotomized.
+If true, animals that can escape while jumping won't not be lobotomized.  
+Setting this to false might lead to incorrect mob behaviour.
 ### look-at-player
 `Default: false`  
 If true, stuck animals will still look at the player.
@@ -49,13 +50,13 @@ How many tick between each check.
 * High value: checks takes less mspt, but vanilla behaviour may be broken.
 ### check-can-jump
 `Default: true`  
-If true, villagers that can escape while jumping won't not be lobotomized.
+If true, villagers that can escape while jumping won't not be lobotomized.  
 Setting this to false might lead to incorrect mob behaviour.
 ### check-on-bed
 `Default: true`  
-If true, villagers standing on bed won't be lobotomized.
+If true, villagers standing on bed won't be lobotomized.  
 Setting this to false might break iron farms.
 ### check-action-block
 `Default: true`  
-If true, villagers with access to a bed or a job site block won't be lobotomized.
+If true, villagers with access to a bed or a job site block won't be lobotomized.  
 Setting this to false might break iron farms and trading halls.
