@@ -5,9 +5,10 @@
 Region file format used when saving on disk.  
 **Available formats:**
 * `ANVIL`: Minecraft default region format.
-* `LINEAR`: Xymb linear format.  
+* `LINEAR`: Xymb linear format. Up to 50% less disk space in the OW/Nether and 95% less disk space in The End.
 
-`LINEAR` is not compatible with `ANVIL`! You **MUST** [convert your map](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools). [Documentation](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools)
+`LINEAR` is not compatible with `ANVIL`! You **MUST** [convert your map](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools).  
+[Linear region format documentation](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools)
 ## region-format.linear
 ### compression-level
 `Default: 1`  
