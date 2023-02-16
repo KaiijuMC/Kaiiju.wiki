@@ -8,7 +8,7 @@ Region file format used when saving on disk.
 * `LINEAR`: Xymb linear format. [Documentation](https://github.com/xymb-endcrystalme/LinearRegionFileFormatTools)
 ## region-format.linear
 ### compression-level
-`Default: 1`
+`Default: 1`  
 ZSTD compression level. Should be between 1 and 22.  
 Recommended levels: 1 / 3 / 6
 ## lobotomize.animal
