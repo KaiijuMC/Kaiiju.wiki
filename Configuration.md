@@ -18,7 +18,7 @@ Recommended levels: 1 / 3 / 6
 ### send-null-entity-packets
 `Default: true`  
 If false server won't send null move entity packets.  
-Recommended: false unless you have a plugin that requires true.
+Recommended: `false` unless you have a plugin that requires true.
 ## lobotomize.animal
 ### enabled
 `Default: false`  
