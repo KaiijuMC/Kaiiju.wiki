@@ -11,6 +11,11 @@ Region file format used when saving on disk.
 `Default: 1`  
 ZSTD compression level. Should be between 1 and 22.  
 Recommended levels: 1 / 3 / 6
+## network
+### send-null-entity-packets
+`Default: true` 
+If false server won't send null move entity packets.  
+Recommended: false unless you have a plugin that requires true.
 ## lobotomize.animal
 ### enabled
 `Default: false`  
