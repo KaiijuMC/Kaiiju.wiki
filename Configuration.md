@@ -27,7 +27,8 @@ Region file format used when saving on disk.
 ## region-format.linear
 ### compression-level
 `Default: 1`  
-ZSTD compression level. Should be between 1 and 22.  
+ZSTD compression level.  
+This value should stay between 1 and 22.  
 Recommended levels: 1 / 3 / 6  
 Comparison:
 |           | Anvil   | Linear 1 | Linear 3 | Linear 6 |
