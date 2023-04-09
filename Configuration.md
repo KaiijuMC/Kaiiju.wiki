@@ -1,4 +1,19 @@
 # kaiiju.yml
+# GLOBAL CONFIGURATION
+## network
+### send-null-entity-packets
+`Default: true`  
+If false server won't send null move entity packets.  
+Recommended: `false` unless you have a plugin that requires true.
+### alternate-keepalive
+`Default: false`  
+Purpur alternate keepalive. 
+Enabling this sends a keepalive packet once per second to a player, and only kicks for timeout if none of them were responded to in 30 seconds. Responding to any of them in any order will keep the player connected. AKA, it won't kick your players because one packet gets dropped somewhere along the lines
+## gameplay
+### server-mod-name
+`Default: Kaiiju`  
+Server name send to the client.
+# PER WORLD CONFIGURATION
 ## region-format
 ### format
 `Default: ANVIL`  
@@ -14,49 +29,14 @@ Region file format used when saving on disk.
 `Default: 1`  
 ZSTD compression level. Should be between 1 and 22.  
 Recommended levels: 1 / 3 / 6
-## network
-### send-null-entity-packets
-`Default: true`  
-If false server won't send null move entity packets.  
-Recommended: `false` unless you have a plugin that requires true.
-## lobotomize.animal
-### enabled
-`Default: false`  
-If true, stuck animals will be lobotomized.  
-You might want to set this to false, unless you have tons (3k+) of stuck animals.
-### check-interval
-`Default: 100`  
-How many tick between each check.  
-* Low value: checks takes more mspt. mobs are lobotomized and unlobotomized faster.
-* High value: checks takes less mspt, but vanilla behaviour may be broken.
-### check-can-jump
-`Default: true`  
-If true, animals that can escape while jumping won't not be lobotomized.  
-Setting this to false might lead to incorrect mob behaviour.
-### look-at-player
-`Default: false`  
-If true, stuck animals will still look at the player.
-### float
-`Default: true`  
-If true, stuck animals will still float when in water.
-## lobotomize.villager
-### enabled
-`Default: false`  
-If true, stuck villager will be lobotomized.
-### check-interval
-`Default: 100`  
-How many tick between each check.  
-* Low value: checks takes more mspt. villagers are lobotomized and unlobotomized faster.
-* High value: checks takes less mspt, but vanilla behaviour may be broken.
-### check-can-jump
-`Default: true`  
-If true, villagers that can escape while jumping won't not be lobotomized.  
-Setting this to false might lead to incorrect mob behaviour.
-### check-on-bed
-`Default: true`  
-If true, villagers standing on bed won't be lobotomized.  
-Setting this to false might break iron farms.
-### check-action-block
-`Default: true`  
-If true, villagers with access to a bed or a job site block won't be lobotomized.  
-Setting this to false might break iron farms and trading halls.
+Comparison:
+|           | Anvil   | Linear 1 | Linear 3 | Linear 6 |
+|-----------|---------|----------|----------|----------|
+| Overworld | 12,64GB | 7,06GB   | 6,88GB   | 5,93GB   |
+| Nether    | 1,55GB  | 624,56MB | 605,07MB | 516,37MB |
+| End       | 4,01GB  | 211,45MB | 194,27MB | 153,08MB |
+| TOTAL     | 18,19GB | 7,88GB   | 7,66GB   | 6,59GB   |
+## gameplay
+### shulker-box-drop-contents-when-destroyed
+`Default: true`
+Should shulker items drop their contents when destroyed (by lava/cactus..) ?
