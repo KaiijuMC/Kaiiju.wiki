@@ -38,5 +38,5 @@ Comparison:
 | TOTAL     | 18,19GB | 7,88GB   | 7,66GB   | 6,59GB   |
 ## gameplay
 ### shulker-box-drop-contents-when-destroyed
-`Default: true`
+`Default: true`  
 Should shulker items drop their contents when destroyed (by lava/cactus..) ?
