@@ -42,10 +42,11 @@ Comparison:
 `Default: true`  
 Should shulker items drop their contents when destroyed (by lava/cactus..) ?
 ### fix-void-trading
-`Default: true`
-Should we fix void trading ?
+`Default: true`  
+Should we fix void trading ?  
 If you turn this to false, we recommend using [Kaiivoid](https://github.com/KaiijuMC/Kaiivoid) plugin.
 ### optimize-hoppers
-Should we turn on Paper hopper optimization ?
-Turn this off if you want your server to be as vanilla as possible.
-Paper hopper optimization break a lot of technical redstone farms.
+`Default: true`  
+Should we turn on Paper hopper optimization ?  
+Turn this off if you want your server to be as vanilla as possible.  
+Paper hopper optimization break a lot of technical redstone farms.  
