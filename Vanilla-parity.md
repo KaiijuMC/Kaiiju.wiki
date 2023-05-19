@@ -8,4 +8,4 @@ Work in progress.
 ## RNG Manipulation
 ## Suppress end platform
 ## Hopper update buds
-## Sliced portals with trapdoors 
+## Sliced portals
