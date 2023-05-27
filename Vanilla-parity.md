@@ -1,9 +1,9 @@
 # Vanilla parity
 This page provides a list of technical vanilla features and instructions on how to reintroduce them.
 
-## TNT Behavior
+## TNT duping
+## Mass TNT explosion
 ## Sand duping
-Work in progress.
 ## Void trading
 ## String duping
 ## RNG Manipulation
