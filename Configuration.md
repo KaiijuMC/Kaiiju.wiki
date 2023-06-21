@@ -37,16 +37,43 @@ Comparison:
 | Nether    | 1,55GB  | 624,56MB | 605,07MB | 516,37MB |
 | End       | 4,01GB  | 211,45MB | 194,27MB | 153,08MB |
 | TOTAL     | 18,19GB | 7,88GB   | 7,66GB   | 6,59GB   |
+## crash-on-broken-symlink
+`Default: true`
+If true, the server will crash on a broken region file symlink.  
+Useful when accessing region files over NFS.
 ## gameplay
-### shulker-box-drop-contents-when-destroyed
-`Default: true`  
-Should shulker items drop their contents when destroyed (by lava/cactus..) ?
 ### fix-void-trading
 `Default: true`  
-Should we fix void trading ?  
+Enable/disable void trading.  
 If you turn this to false, we recommend using [Kaiivoid](https://github.com/KaiijuMC/Kaiivoid) plugin.
 ### optimize-hoppers
 `Default: true`  
 Should we turn on Paper hopper optimization ?  
 Turn this off if you want your server to be as vanilla as possible.  
 Paper hopper optimization break a lot of technical redstone farms.  
+### tick-when-empty
+`Default: true`
+If true, the world will be ticked when empty (no players).
+### break-redstone-on-top-of-trap-doors-early
+`Default: true`
+Always break redstone on top of trap doors if true.  
+Disabling this will allow portal slicing, and trapdoors lag machines.
+### fix-tripwire-state-inconsistency
+`Default: true`
+If false, string duplication will be enabled.  
+Disabling this will also allow end obsidian platform suppression.
+### safe-teleportation
+`Default: true`
+If false, end portal will teleport removed entities.  
+Disable this if you want to allow sand duping.
+### sand-duplication
+`Default: false`
+Allow sand duplication. Need `safe-teleportation: false` to work.
+## optimization
+### shulker-box-drop-contents-when-destroyed
+`Default: true`  
+Should shulker items drop their contents when destroyed (by lava/cactus..) ?
+### enable-entity-throttling
+`Default: false`  
+Enable entity throttling.  
+Please use `kaiiju-entity-limits.yml` to configure.
