@@ -45,7 +45,8 @@ Disable thread safety checks. Don't enable this.
 
 ### async-path-processing.enable
 `Default: false`  
-Enable async path processing.
+Enable async path processing.  
+**Requires a restart!**
 
 ### async-path-processing.max-threads
 `Default: 0`  
