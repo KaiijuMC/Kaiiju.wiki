@@ -62,7 +62,7 @@ Determines how long idle threads are kept alive when the number of threads excee
 A short keep-alive time ensures that unnecessary threads are terminated quickly when not needed.
 
 ### async-path-processing.queue-capacity
-`Default: 700`  
+`Default: 4096`  
 Defines how many tasks can be waiting in the queue before new threads are created.  
 A larger queue capacity can help absorb short bursts of tasks without creating additional threads.
 
